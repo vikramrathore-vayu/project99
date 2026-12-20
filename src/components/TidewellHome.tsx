@@ -374,9 +374,9 @@ export function TidewellHome() {
             ))}
           </div>
 
-          <h1 className="max-w-[11ch] sm:max-w-none text-[clamp(2.8rem,11vw,6.8rem)] font-bold leading-[0.94] tracking-[-0.04em] text-[#111111]">
+          <h1 className="max-w-[11ch] sm:max-w-none text-[clamp(2.8rem,11vw,6.8rem)] font-bold leading-[0.94] tracking-[-0.04em] text-[#121214]">
             Ideas into{" "}
-            <span className="text-[#C8102E] italic">Impact.</span>
+            <span className="font-editorial italic font-normal text-[#C8102E] tracking-[-0.01em]">Impact.</span>
           </h1>
 
           <p className="mt-4 max-w-md text-[15px] sm:text-[17px] leading-relaxed text-[#6E6562]">

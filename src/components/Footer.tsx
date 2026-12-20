@@ -41,6 +41,8 @@ export function Footer() {
               <li><Link href="/work" className="hover:text-white transition-colors">Work &amp; Case Studies</Link></li>
               <li><Link href="/services" className="hover:text-white transition-colors">Services</Link></li>
               <li><Link href="/about" className="hover:text-white transition-colors">About Founder</Link></li>
+              <li><Link href="/blog" className="hover:text-white transition-colors">Blog &amp; Insights</Link></li>
+              <li><Link href="/faq" className="hover:text-white transition-colors">FAQ</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
@@ -69,6 +71,7 @@ export function Footer() {
                 </a>
               </li>
               <li className="text-[#A3A3AA]">Founder: {SITE.founder}</li>
+              <li className="text-[#E5D4C8] text-[13px] font-medium">Udyam Registered Agency (India)</li>
               <li className="text-[#A3A3AA]">{SITE.positioning}</li>
             </ul>
           </div>

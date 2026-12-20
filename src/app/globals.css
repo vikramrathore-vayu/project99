@@ -1,16 +1,21 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #FAF5EE;
-  --bg-soft: #F5EFE6;
+  --bg: #FAF7F2;
+  --bg-soft: #F4EFE7;
   --white: #FFFFFF;
   --crimson: #C8102E;
-  --crimson-dark: #A80D18;
-  --beige: #E2CBBF;
-  --ink: #111111;
-  --muted: #6E6562;
-  --dark: #111113;
-  --dark-muted: #8C8F9A;
+  --crimson-dark: #8E1124;
+  --beige: #E5D4C8;
+  --ink: #121214;
+  --muted: #6A615D;
+  --dark: #140D10;
+  --dark-muted: #9C969A;
+}
+
+.font-editorial {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
 }
 
 * {
