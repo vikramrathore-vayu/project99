@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FAF5EE;
+  --bg-soft: #F5EFE6;
+  --white: #FFFFFF;
+  --crimson: #C8102E;
+  --crimson-dark: #A80D18;
+  --beige: #E2CBBF;
+  --ink: #111111;
+  --muted: #6E6562;
+  --dark: #111113;
+  --dark-muted: #8C8F9A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Dark nav state when crossing manifesto / dark sections */
+body.dark-nav .vx-nav-link {
+  color: #9A98A0;
+}
+body.dark-nav .vx-nav-link:hover,
+body.dark-nav .vx-nav-link-active {
+  color: #FFFFFF;
+}
+body.dark-nav .vx-nav-btn {
+  background: #FFFFFF;
+  color: #111111;
+}
+body.dark-nav .vx-nav-btn:hover {
+  background: #FAF5EE;
+}
+body.dark-nav .vx-burger span {
+  background: #FFFFFF;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #D5C6BC;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--crimson);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vx-story-section {
+    height: auto !important;
+  }
+  .vx-manifesto-section {
+    height: auto !important;
+  }
+  .vx-sticky-stage {
+    position: relative !important;
+    height: auto !important;
+    padding: 96px 16px 64px !important;
+  }
+}
