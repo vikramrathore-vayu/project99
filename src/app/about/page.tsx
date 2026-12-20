@@ -90,6 +90,26 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
+
+        {/* Certificates & Awards Section */}
+        <section className="mt-20">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-[#C8102E]">
+            Authenticity &amp; Recognition
+          </p>
+          <h2 className="mt-2 text-[clamp(1.8rem,4vw,2.8rem)] font-bold tracking-[-0.03em] text-[#111111]">
+            Certificates &amp; <span className="italic text-[#C8102E]">Awards.</span>
+          </h2>
+          <p className="mt-2 max-w-xl text-[15px] text-[#6E6562]">
+            Verified digital marketing training, SEO recognition, and live campaign certifications.
+          </p>
+          <div className="mt-7 overflow-hidden rounded-[24px] border border-black/10 bg-white p-3 shadow-[0_14px_40px_rgba(17,17,17,0.07)]">
+            <img
+              src="/images/proof/certificates.webp"
+              alt="Vikram Singh certificates and awards"
+              className="w-full rounded-2xl object-cover"
+            />
+          </div>
+        </section>
       </div>
     </div>
   );

@@ -86,16 +86,16 @@ export const SERVICES: ServiceItem[] = [
 ];
 
 export const SAMPLE_VIDEOS = [
-  { id: "reel-1", title: "Edited Reel 01", subtitle: "Short-form pacing & visual storytelling", src: "/videos/sample-reel-1.mp4", poster: "/images/posters/reel-1.jpg" },
-  { id: "reel-2", title: "Edited Reel 02", subtitle: "Hook-led mobile edit", src: "/videos/sample-reel-2.mp4", poster: "/images/posters/reel-2.jpg" },
-  { id: "reel-3", title: "Edited Reel 03", subtitle: "Fitness supplements trust reel", src: "/videos/sample-reel-3.mp4", poster: "/images/posters/reel-3.jpg" },
-  { id: "reel-4", title: "Edited Reel 04", subtitle: "Vertical 9:16 brand reel", src: "/videos/sample-reel-4.mp4", poster: "/images/posters/reel-4.jpg" },
-  { id: "reel-5", title: "Edited Reel 05", subtitle: "Talking-head / UGC edit", src: "/videos/sample-reel-5.mp4", poster: "/images/posters/reel-5.jpg" },
-  { id: "reel-6", title: "Edited Reel 06", subtitle: "Fast-cut social media reel", src: "/videos/sample-reel-6.mp4", poster: "/images/posters/reel-6.jpg" },
-  { id: "reel-7", title: "Edited Reel 07", subtitle: "Creator-led UGC showcase", src: "/videos/sample-reel-7.mp4", poster: "/images/posters/reel-7.jpg" },
-  { id: "reel-8", title: "Edited Reel 08", subtitle: "Fashion D2C reel edit", src: "/videos/sample-reel-8.mp4", poster: "/images/posters/reel-8.jpg" },
-  { id: "reel-9", title: "Edited Reel 09", subtitle: "Brand promo Reel edit", src: "/videos/sample-reel-9.mp4", poster: "/images/posters/reel-9.jpg" },
-  { id: "reel-10", title: "Edited Reel 10", subtitle: "Mobile-first vertical Reel", src: "/videos/sample-reel-10.mp4", poster: "/images/posters/reel-10.jpg" },
+  { id: "reel-1", title: "Aayuza Brand", subtitle: "Short-form pacing & visual storytelling", src: "/videos/sample-reel-1.mp4", poster: "/images/posters/reel-1.jpg" },
+  { id: "reel-2", title: "Satva Home Art", subtitle: "Hook-led mobile edit", src: "/videos/sample-reel-2.mp4", poster: "/images/posters/reel-2.jpg" },
+  { id: "reel-3", title: "VAYU createX", subtitle: "Agency brand reel", src: "/videos/sample-reel-3.mp4", poster: "/images/posters/reel-3.jpg" },
+  { id: "reel-4", title: "Jewels of Love", subtitle: "Vertical 9:16 jewellery reel", src: "/videos/sample-reel-4.mp4", poster: "/images/posters/reel-4.jpg" },
+  { id: "reel-5", title: "Kiviro", subtitle: "D2C baby apparel edit", src: "/videos/sample-reel-5.mp4", poster: "/images/posters/reel-5.jpg" },
+  { id: "reel-6", title: "Sarvaank", subtitle: "EdTech reel edit", src: "/videos/sample-reel-6.mp4", poster: "/images/posters/reel-6.jpg" },
+  { id: "reel-7", title: "Custom Craft", subtitle: "Creator-led showcase", src: "/videos/sample-reel-7.mp4", poster: "/images/posters/reel-7.jpg" },
+  { id: "reel-8", title: "Fashion D2C", subtitle: "Fashion reel edit", src: "/videos/sample-reel-8.mp4", poster: "/images/posters/reel-8.jpg" },
+  { id: "reel-9", title: "Sarvaank", subtitle: "NEET / JEE promo reel", src: "/videos/sample-reel-9.mp4", poster: "/images/posters/reel-9.jpg" },
+  { id: "reel-10", title: "AMG Resort", subtitle: "Amara Marriage Garden reel", src: "/videos/sample-reel-10.mp4", poster: "/images/posters/reel-10.jpg" },
 ];
 
 export interface ProjectItem {
@@ -168,6 +168,7 @@ export const PROJECTS: ProjectItem[] = [
       "/images/graphics/gfx-28.webp",
       "/images/graphics/gfx-37.webp",
     ],
+    sampleVideos: [SAMPLE_VIDEOS[9]],
   },
   {
     id: "jewels-of-love",
@@ -189,6 +190,7 @@ export const PROJECTS: ProjectItem[] = [
       "/images/graphics/gfx-24.webp",
       "/images/graphics/gfx-25.webp",
     ],
+    sampleVideos: [SAMPLE_VIDEOS[3]],
   },
   {
     id: "baby-joey",
@@ -203,6 +205,7 @@ export const PROJECTS: ProjectItem[] = [
     result: "390,934 views in 30 days (+210.2% follower growth).",
     image: "",
     logo: "/images/logos/baby-joey.png",
+    sampleImages: ["/images/proof/baby-joey-insights.webp"],
   },
   {
     id: "sarvaank",
@@ -223,6 +226,7 @@ export const PROJECTS: ProjectItem[] = [
       "/images/graphics/gfx-12.webp",
       "/images/graphics/gfx-29.webp",
     ],
+    sampleVideos: [SAMPLE_VIDEOS[5], SAMPLE_VIDEOS[8]],
   },
   {
     id: "chocobliss",
@@ -259,6 +263,7 @@ export const PROJECTS: ProjectItem[] = [
     result: "48 posts, 530 followers, and 33.3K+ organic views.",
     image: "",
     logo: "/images/logos/lets-check-in.png",
+    sampleImages: ["/images/proof/lets-check-in-insights.webp"],
   },
   {
     id: "wicky-rathore",
@@ -274,6 +279,7 @@ export const PROJECTS: ProjectItem[] = [
     image: "",
     handle: "@wicky_rathore",
     instagramUrl: "https://www.instagram.com/wicky_rathore",
+    sampleImages: ["/images/proof/wicky-insights.webp"],
   },
 ];
 
