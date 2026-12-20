@@ -13,25 +13,25 @@ export default function WorkPage() {
   return (
     <div className="bg-[#FAF5EE] pt-28 md:pt-36 pb-20 px-5 md:px-10">
       <div className="mx-auto max-w-[1280px]">
-        {/* Brand-Colored Portfolio PDF Banner (Crimson Red + Warm Cream + White) */}
-        <div className="mb-14 rounded-[28px] border border-white/25 bg-gradient-to-br from-[#C8102E] via-[#A80D18] to-[#2A0A10] p-7 md:p-11 text-[#FAF5EE] shadow-[0_20px_50px_rgba(200,16,46,0.22)] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        {/* Brand-Colored Portfolio PDF Banner (Compact on mobile, unchanged on desktop!) */}
+        <div className="mb-8 md:mb-14 rounded-[22px] md:rounded-[28px] border border-white/25 bg-gradient-to-br from-[#C8102E] via-[#A80D18] to-[#2A0A10] p-5 md:p-11 text-[#FAF5EE] shadow-[0_16px_40px_rgba(200,16,46,0.2)] flex flex-col md:flex-row items-start md:items-center justify-between gap-4 md:gap-6">
           <div className="max-w-xl">
-            <span className="inline-block rounded-full bg-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#FAF5EE]">
+            <span className="inline-block rounded-full bg-white/15 px-2.5 py-0.5 md:px-3 md:py-1 text-[10px] md:text-[11px] font-bold uppercase tracking-[0.14em] text-[#FAF5EE]">
               Portfolio Deck
             </span>
-            <h1 className="mt-3 text-[clamp(2rem,4.5vw,3.3rem)] font-bold leading-[1.05] tracking-[-0.03em]">
+            <h1 className="mt-2 md:mt-3 text-[1.45rem] md:text-[3.3rem] font-bold leading-[1.08] tracking-[-0.03em]">
               Open or Download Portfolio PDF
             </h1>
-            <p className="mt-2 text-[15px] text-white/85">
-              View the full deck right in your browser—or tap once to save it to your phone.
+            <p className="mt-1.5 md:mt-2 text-[13px] md:text-[15px] text-white/85">
+              View the full deck in your browser—or save it to your phone.
             </p>
           </div>
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-2.5 md:gap-3">
             <a
               href={SITE.portfolioPdf}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-13 shrink-0 items-center gap-2 rounded-full bg-[#FAF5EE] px-7 text-[15px] font-bold text-[#111111] shadow-xl transition-transform hover:scale-[1.03] hover:bg-white"
+              className="inline-flex h-10 md:h-13 shrink-0 items-center gap-1.5 md:gap-2 rounded-full bg-[#FAF5EE] px-5 md:px-7 text-[13px] md:text-[15px] font-bold text-[#111111] shadow-xl transition-transform hover:scale-[1.03] hover:bg-white"
             >
               <span>Open PDF</span>
               <span className="text-[#C8102E]">↗</span>
@@ -39,7 +39,7 @@ export default function WorkPage() {
             <a
               href={SITE.portfolioPdf}
               download="VAYU-createX-Portfolio.pdf"
-              className="inline-flex h-13 shrink-0 items-center gap-2 rounded-full border border-white/30 bg-white/10 px-7 text-[15px] font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/20"
+              className="inline-flex h-10 md:h-13 shrink-0 items-center gap-1.5 md:gap-2 rounded-full border border-white/30 bg-white/10 px-5 md:px-7 text-[13px] md:text-[15px] font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/20"
             >
               <span>Download</span>
               <span>↓</span>

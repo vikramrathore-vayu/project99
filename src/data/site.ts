@@ -95,7 +95,7 @@ export const SAMPLE_VIDEOS = [
   { id: "reel-7", title: "Custom Craft", subtitle: "Creator-led showcase", src: "/videos/sample-reel-7.mp4", poster: "/images/posters/reel-7.jpg" },
   { id: "reel-8", title: "Fashion D2C", subtitle: "Fashion reel edit", src: "/videos/sample-reel-8.mp4", poster: "/images/posters/reel-8.jpg" },
   { id: "reel-9", title: "Sarvaank", subtitle: "NEET / JEE promo reel", src: "/videos/sample-reel-9.mp4", poster: "/images/posters/reel-9.jpg" },
-  { id: "reel-10", title: "AMG Resort", subtitle: "Amara Marriage Garden reel", src: "/videos/sample-reel-10.mp4", poster: "/images/posters/reel-10.jpg" },
+  { id: "reel-10", title: "AMG Resort", subtitle: "Amayra Marriage Garden reel", src: "/videos/sample-reel-10.mp4", poster: "/images/posters/reel-10.jpg" },
 ];
 
 export interface ProjectItem {
@@ -147,7 +147,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "amg-resort",
-    title: "AMG Resort (Amara Marriage Garden)",
+    title: "AMG Resort (Amayra Marriage Garden)",
     category: "Social Media Management",
     label: "Hospitality & Events",
     metric: "Remote",
@@ -337,7 +337,7 @@ export interface WheelCardData {
  */
 export const WHEEL_CARDS: WheelCardData[] = [
   { title: "VAYU createX", subtitle: "Digital marketing agency", tag: "Agency", tone: "crimson", stat: "01", image: "/images/graphics/gfx-26.webp" },
-  { title: "AMG Resort", subtitle: "Amara Marriage Garden", tag: "Events", tone: "cream", stat: "02", image: "/images/graphics/gfx-04.webp" },
+  { title: "AMG Resort", subtitle: "Amayra Marriage Garden", tag: "Events", tone: "cream", stat: "02", image: "/images/graphics/gfx-04.webp" },
   { title: "Jewels of Love", subtitle: "Luxury jewellery creatives", tag: "Jewellery", tone: "charcoal", stat: "03", image: "/images/graphics/gfx-22.webp" },
   { title: "Sarvaank", subtitle: "NEET & JEE content system", tag: "EdTech", tone: "crimson", stat: "04", image: "/images/graphics/gfx-29.webp" },
   { title: "ChocoBliss", subtitle: "Warm editorial visual kit", tag: "Design", tone: "beige", stat: "05", image: "/images/graphics/gfx-03.webp" },

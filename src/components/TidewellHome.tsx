@@ -319,11 +319,11 @@ export function TidewellHome() {
           }
         }
 
-        // Switch fixed navbar to dark mode near end of story or inside manifesto
+        // Switch fixed navbar to dark mode ONLY when inside the dark expanding window or dark manifesto
         const inDarkManifesto =
           manifestoEl && manifestoEl.getBoundingClientRect().top <= 80 && manifestoEl.getBoundingClientRect().bottom >= 80;
-        const shouldDark = p > 0.88 || Boolean(inDarkManifesto);
-        document.body.classList.toggle("dark-nav", shouldDark);
+        const inDarkStoryWindow = p > 0.88 && rect.bottom > 80;
+        document.body.classList.toggle("dark-nav", Boolean(inDarkStoryWindow || inDarkManifesto));
       }
 
       // Manifesto horizontal scroll
@@ -350,8 +350,8 @@ export function TidewellHome() {
 
   return (
     <div className="w-full overflow-x-clip">
-      {/* 1. TIDEWELL-INSPIRED SCROLL STORY */}
-      <section ref={storyRef} id="story" className="vx-story-section relative h-[520vh] bg-[#FAF5EE]">
+      {/* 1. TIDEWELL-INSPIRED SCROLL STORY (shorter & faster on mobile!) */}
+      <section ref={storyRef} id="story" className="vx-story-section relative h-[320vh] md:h-[520vh] bg-[#FAF5EE]">
         {/* Hero Layer (scrolls away cleanly) */}
         <header
           ref={heroTextRef}
@@ -416,7 +416,7 @@ export function TidewellHome() {
             <div className="mt-5 flex items-center justify-center gap-3">
               <Link
                 href="/work"
-                className="inline-flex h-11 items-center gap-2 rounded-full bg-[#111111] px-6 text-[14px] font-medium text-[#FAF5EE] transition-colors hover:bg-[#C8102E]"
+                className="inline-flex h-11 items-center gap-2 rounded-full bg-[#C8102E] px-6 text-[14px] font-semibold text-white shadow-lg transition-colors hover:bg-[#A80D18]"
               >
                 View Real Work →
               </Link>
@@ -533,11 +533,11 @@ export function TidewellHome() {
         </div>
       </section>
 
-      {/* 2. BRAND BURGUNDY MANIFESTO HORIZONTAL SCROLL */}
+      {/* 2. BRAND BURGUNDY MANIFESTO HORIZONTAL SCROLL (shorter on mobile!) */}
       <section
         ref={manifestoRef}
         id="manifesto"
-        className="vx-manifesto-section relative h-[280vh] text-white"
+        className="vx-manifesto-section relative h-[155vh] md:h-[280vh] text-white"
         style={{ background: "linear-gradient(135deg, #2A0A10 0%, #4A0D18 50%, #1F090E 100%)" }}
       >
         <div className="vx-sticky-stage sticky top-0 h-[100svh] w-full overflow-hidden flex items-center">
@@ -591,7 +591,18 @@ export function TidewellHome() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {/* Mobile: single crisp Social Media Services button */}
+          <div className="md:hidden">
+            <Link
+              href="/services"
+              className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#C8102E] px-6 text-[15px] font-semibold text-white shadow-md transition-colors hover:bg-[#A80D18]"
+            >
+              Social Media Services →
+            </Link>
+          </div>
+
+          {/* Desktop: full 4-card grid (unchanged) */}
+          <div className="hidden md:grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {SERVICES.map((svc) => (
               <div
                 key={svc.id}
@@ -643,7 +654,7 @@ export function TidewellHome() {
             </Link>
           </div>
           <div className="flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory">
-            {SAMPLE_VIDEOS.slice(0, 6).map((vid, idx) => (
+            {[SAMPLE_VIDEOS[2], SAMPLE_VIDEOS[5], SAMPLE_VIDEOS[8], SAMPLE_VIDEOS[0], SAMPLE_VIDEOS[3], SAMPLE_VIDEOS[9]].map((vid, idx) => (
               <Link
                 key={vid.id}
                 href="/work"

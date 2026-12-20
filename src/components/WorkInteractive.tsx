@@ -51,7 +51,7 @@ export function WorkInteractive() {
                     )}
                   </div>
                 </div>
-                <div className="text-right shrink-0">
+                <div className="hidden sm:block text-right shrink-0">
                   <p className="text-[22px] font-black leading-none text-[#1D2433]">
                     {project.metric}
                   </p>
