@@ -67,11 +67,15 @@ export const BLOG_POSTS: BlogPost[] = [
 
 export const FAQS = [
   {
-    q: "Who is behind VAYU createX?",
-    a: "VAYU createX is an Udyam-registered social media management agency founded by Vikram Singh, based in India and working remotely with brands worldwide. You communicate directly with the founder—no middlemen.",
+    q: "What is Vayu Createx?",
+    a: "Vayu Createx is a remote social media marketing and creative agency based in Jaipur, Rajasthan, India. It helps brands worldwide grow online through organic Instagram management, short-form Reels production, authentic UGC videos, content calendars, branding, and graphic design.",
   },
   {
-    q: "What services does VAYU createX offer?",
+    q: "Who founded Vayu Createx?",
+    a: "Vayu Createx was founded by Vikram Singh, a social media strategist and content creator based in Jaipur, India. Clients work directly with the founder on strategy, scripting, editing, and publishing.",
+  },
+  {
+    q: "What services does Vayu Createx offer?",
     a: "Our core focus is Social Media Management (brand research, strategy, content calendars, captions, and scheduling), supported by Short-Form Video & Reels editing, UGC videos, and editorial Graphic Posts & Carousels.",
   },
   {

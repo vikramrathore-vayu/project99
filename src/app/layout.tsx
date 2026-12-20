@@ -7,32 +7,41 @@ import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 export const metadata: Metadata = {
   metadataBase: new URL("https://vayucreatex.in"),
   title: {
-    default: "VAYU createX — Social Media Management, Reels & UGC | Worldwide",
-    template: "%s | VAYU createX",
+    default: "Vayu Createx | Remote Social Media Marketing & Creative Agency",
+    template: "%s | Vayu Createx",
   },
   description:
-    "Udyam-registered social media management agency founded by Vikram Singh. Based in India, working worldwide—Reels editing, UGC videos, content strategy & editorial design.",
+    "Vayu Createx is a remote social media marketing and creative agency founded by Vikram Singh in Jaipur, India. We specialize in organic Instagram management, high-converting Reels production, content calendars, branding, and Meta Ads.",
   keywords: [
-    "VAYU createX",
+    "Vayu Createx",
+    "VayuCreatex",
     "Vikram Singh",
-    "social media management agency",
-    "short-form video editing",
+    "social media marketing agency",
+    "remote creative agency",
+    "Instagram management",
+    "Reels production",
     "UGC videos",
-    "Instagram growth",
-    "content strategy",
-    "India remote marketing agency",
+    "Meta Ads",
+    "Jaipur India marketing agency",
   ],
   openGraph: {
-    title: "VAYU createX — Ideas into Impact",
+    title: "Vayu Createx | Remote Social Media Marketing & Creative Agency",
     description:
-      "Social media management, short-form Reels editing, UGC videos & editorial graphics for brands worldwide.",
-    url: "https://vayucreatex.in",
-    siteName: "VAYU createX",
+      "Vayu Createx is a remote social media marketing and creative agency founded by Vikram Singh in Jaipur, India. Organic Instagram management, Reels production, UGC, branding & Meta Ads.",
+    url: "https://vayucreatex.in/",
+    siteName: "Vayu Createx",
     type: "website",
-    images: [{ url: "/images/vayu-logo.png", alt: "VAYU createX logo" }],
+    images: [{ url: "/images/vayu-logo.png", alt: "Vayu Createx logo" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vayu Createx | Remote Social Media Marketing & Creative Agency",
+    description:
+      "Founded by Vikram Singh in Jaipur, India. Remote social media management, Reels, UGC, branding & Meta Ads for brands worldwide.",
+    images: ["/images/vayu-logo.png"],
   },
   alternates: {
-    canonical: "https://vayucreatex.in",
+    canonical: "https://vayucreatex.in/",
   },
 };
 
@@ -42,13 +51,29 @@ const structuredData = {
     {
       "@type": "Organization",
       "@id": "https://vayucreatex.in/#organization",
-      name: "VAYU createX",
+      name: "Vayu Createx",
+      alternateName: ["VayuCreatex", "Vayu Digital", "Vayu Marketing"],
       url: "https://vayucreatex.in",
       logo: "https://vayucreatex.in/images/vayu-logo.png",
-      description:
-        "Udyam-registered remote social media management, short-form Reels editing, UGC video, and editorial graphic design agency founded by Vikram Singh. Based in India, serving brands worldwide.",
-      sameAs: ["https://www.instagram.com/vayu_createx"],
       founder: { "@id": "https://vayucreatex.in/#person" },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Jaipur",
+        addressRegion: "Rajasthan",
+        addressCountry: "IN",
+      },
+      description:
+        "Vayu Createx is an Udyam-registered remote social media marketing and creative agency offering organic Instagram management, content calendars, Reels production, UGC videos, branding, graphics, and Meta Ads for brands worldwide.",
+      serviceType: [
+        "Social Media Marketing",
+        "Instagram Management",
+        "Reels Production",
+        "UGC Videos",
+        "Meta Ads",
+        "Content Strategy",
+        "Branding and Graphic Design",
+      ],
+      sameAs: ["https://www.instagram.com/vayu_createx"],
       contactPoint: {
         "@type": "ContactPoint",
         telephone: "+91-78510-67550",
@@ -80,7 +105,7 @@ const structuredData = {
     {
       "@type": "WebSite",
       url: "https://vayucreatex.in",
-      name: "VAYU createX",
+      name: "Vayu Createx",
     },
   ],
 };
